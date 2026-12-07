@@ -11,13 +11,13 @@ Hands-on network forensics, packet-level threat hunting, and intrusion extractin
 
 | # | Investigation / Case Title | Platform / Source | Primary Focus & Techniques | Report |
 | :--- | :--- | :--- | :--- | :--- |
-| **01** | **Phishing-to-Cobalt Strike C2 & Mailspam Traffic Analysis** (*Carnage*) | TryHackMe (PCAP via Brad Duncan) | HTTP/ZIP header carving, TLS certificate CA verification, malleable C2 masquerading, DNS IP-check triage, SMTP mailspam extraction | [View Case Report](./cases/01-carnage-cobalt-strike-triage.md) |
+| **01** | **Phishing-to-Cobalt Strike C2 & Mailspam Traffic Analysis** (*Carnage*) | TryHackMe (PCAP via Brad Duncan) | HTTP/ZIP header carving, TLS certificate CA verification, malleable C2 masquerading, DNS IP-check triage, SMTP mailspam extraction | [View Case Report](./cases/01-carnage_cobalt_strike_triage.md) |
 
 ## Repository Structure
 ```text
 Digital-Forensics/
 ├── README.md                                      # Repository overview & case study index
 ├── cases/
-│   └── 01-carnage-cobalt-strike-triage.md         # Full packet triage report & defanged IOCs
+│   └── 01-carnage_cobalt_strike_triage.md         # Full packet triage report & defanged IOCs
 └── rules/
     └── (upcoming) custom-snort.rules              # Custom IDS rules written from analyzed PCAPs
